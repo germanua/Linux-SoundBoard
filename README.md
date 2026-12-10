@@ -24,32 +24,12 @@
 
 ## What Rumpus does
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/film-keys.webp" alt="A keyboard in close-up, Ctrl and 1 pressed" width="100%">
-      <h3>Any combo. Wayland or X11.</h3>
-      Global hotkeys, in every app, on either display server.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/film-call.webp" alt="A group call; your tile carries your voice and a sound together" width="100%">
-      <h3>Into the call.</h3>
-      Your voice and your sounds together on <b>Rumpus Mic</b>, a PipeWire virtual microphone for Discord, OBS and games.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/film-even.webp" alt="Four sounds of different loudness evened out under a limiter line" width="100%">
-      <h3>Every sound, the same loudness.</h3>
-      Quiet ones lifted. Peaks caught.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/film-deck.webp" alt="A Stream Deck with sound names on its keys" width="100%">
-      <h3>Your sounds, on real keys.</h3>
-      Sound names, hotkeys and playback progress on Stream Deck LCD keys, or through OpenDeck. Full version.
-    </td>
-  </tr>
-</table>
+- **Any combo, Wayland or X11.** Global hotkeys in every app, on either display server.
+- **Into the call.** Your voice and your sounds together on **Rumpus Mic**, a PipeWire virtual
+  microphone for Discord, OBS and games.
+- **Every sound, the same loudness.** Quiet ones lifted, peaks caught.
+- **Your sounds, on real keys.** Sound names, hotkeys and playback progress on Stream Deck LCD
+  keys, or through OpenDeck. Full version.
 
 ## A look inside
 
